@@ -1,0 +1,20 @@
+{
+  "name": "arcade_tdk",
+  "package": "arcade-tdk",
+  "version": "1.0.0",
+  "title": "مكتبة arcade_tdk — مكتبة arcade_tdk للغة APL للغة APL",
+  "description": "مكتبة arcade_tdk للغة APL. كلمات عربية للغة APL تلف حزمة arcade_tdk.",
+  "entry": "arcade_tdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arcade-tdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arcade_tdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arcade_tdk"
+}
